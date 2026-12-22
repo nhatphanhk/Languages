@@ -2,7 +2,7 @@
 
 [Tiếng Trung](../README.md) · [Nhập môn](../foundations/README.md) · [Kho tra cứu](../reference/README.md) · [Lộ trình HSK](../hsk/README.md)
 
-Bên cạnh lộ trình HSK, trang này tổng hợp các mẫu diễn đạt **tự nhiên trong đời sống và công sở hiện đại**, cùng những quy tắc văn hóa giúp bạn giao tiếp đúng mực với người bản xứ.
+Bên cạnh lộ trình HSK, trang này tổng hợp các mẫu diễn đạt trong đời sống và công sở hiện đại. Học thêm [cách xưng hô, mời trà và chúc Tết ở Trung Quốc so với Việt Nam](culture.md).
 
 ## 1. Giao tiếp đời sống hàng ngày
 
@@ -32,7 +32,7 @@ Bên cạnh lộ trình HSK, trang này tổng hợp các mẫu diễn đạt **
 
 ### A. Xưng hô và tin nhắn công việc (WeChat / Email)
 
-Trong môi trường doanh nghiệp Trung Quốc, cách gọi chuẩn là **`Họ + Chức danh`** (*王总* — Tổng giám đốc Vương, *李经理* — Quản lý Lý, *张老师* — Chuyên gia/Cô/Thầy Trương). Với đồng nghiệp ngang hàng hoặc lớn tuổi hơn một chút có thể dùng *小 + Họ* (cho người nhỏ tuổi hơn) hoặc *老 + Họ* (thân mật với người lớn tuổi hơn).
+Trong nhiều doanh nghiệp Trung Quốc, bạn sẽ nghe **họ + chức danh** như *王总* (Giám đốc Vương) hay *李经理* (Quản lý Lý). Nếu chưa biết chức danh, hãy hỏi cách xưng hô. Cách gọi *小 + họ* hoặc *老 + họ* phụ thuộc vào quan hệ và thói quen của nhóm. Nên nghe cách đồng nghiệp tự giới thiệu trước khi dùng.
 
 | Mục đích | Mẫu câu chuẩn công sở | Pinyin |
 |---|---|---|
@@ -59,7 +59,7 @@ Trong môi trường doanh nghiệp Trung Quốc, cách gọi chuẩn là **`H�
 
 ### C. Họp hành, góp ý và từ chối khéo
 
-Người Trung Quốc rất coi trọng **thể diện (面子)** — tránh bác bỏ thẳng thừng bằng *你错了* hay *不行*.
+Khi góp ý trước nhóm, bạn có thể giữ thể diện (*面子*, *miànzi*) cho người trình bày bằng cách nêu vấn đề cụ thể và đề xuất bước tiếp theo. Thử thay *你错了* bằng một câu hỏi về số liệu.
 
 | Ý muốn nói | Tránh nói thẳng | Cách nói chuyên nghiệp & mềm mại hơn |
 |---|---|---|
@@ -72,15 +72,15 @@ Người Trung Quốc rất coi trọng **thể diện (面子)** — tránh bá
 ## 3. Văn hóa giao tiếp và phép lịch sự cần biết
 
 1. **Làm mềm câu đề nghị**:
-   - Thêm **请** (*xin mời*), **麻烦** (*làm phiền*), lặp động từ (*看一下、帮我查一下*), hoặc đặt trợ từ **吧** cuối câu để biến câu mệnh lệnh thành lời đề nghị nhẹ nhàng.
+   - Thử thêm **请** (*xin mời*), **麻烦** (*làm phiền*), lặp động từ (*看看*), dùng **一下** (*帮我查一下*) hoặc đặt **吧** cuối câu đề nghị (*我们走吧* — Mình đi nhé).
 2. **Đáp lại lời khen**:
-   - Trước đây thường đáp khiêm tốn *哪里哪里* (*đâu có đâu*), ngày nay giới trẻ và môi trường công sở hay đáp tự nhiên: *谢谢，过奖了* (*cảm ơn, bạn quá khen rồi*) hoặc *谢谢，还需要继续努力* (*cảm ơn, tôi vẫn cần cố gắng thêm*).
+   - Có thể đáp khiêm tốn *哪里哪里* (*đâu có đâu*), *谢谢，过奖了* (*cảm ơn, bạn quá khen rồi*) hoặc đơn giản là *谢谢* (*cảm ơn*).
 3. **Con số và quà tặng**:
-   - Số yêu thích: **8** (*bā*, gần âm *发* — phát tài), **6** (*liù*, *六六大顺* — thuận lợi), **9** (*jiǔ*, *久* — lâu dài).
-   - Tránh tặng **đồng hồ treo tường/để bàn** (*送钟 sòng zhōng* đồng âm *送终* — tiễn biệt), **ô/dù** (*伞 sǎn* đồng âm *散* — chia lìa), và tránh tặng số lượng **4** (*四 sì* gần âm *死* — chết).
+   - Một số người thích **8** (*bā*, gợi liên tưởng đến *发* — phát tài), **6** (*liù*, *六六大顺* — thuận lợi), **9** (*jiǔ*, đồng âm với *久* — lâu dài).
+   - Một số người kiêng tặng đồng hồ treo tường hoặc để bàn vì *送钟* (*sòng zhōng*) đồng âm với *送终* (lo việc cuối đời cho người thân). *伞* (*sǎn*, ô) gần âm *散* (*sàn*, tan), *四* (*sì*, bốn) gần âm *死* (*sǐ*, chết). Hỏi người thân của người nhận nếu chưa rõ họ có kiêng những món này không.
 4. **Ngôn ngữ bàn tiệc & tiếp khách**:
-   - Khi cụng ly với người lớn tuổi hoặc cấp trên, đặt **miệng ly của mình thấp hơn** đối phương một chút.
-   - Khi nhận/đưa danh thiếp hoặc quà, luôn dùng **hai tay**, nhận xong nên đọc qua một lượt trước khi cất.
+   - Ở một số bàn tiệc, bạn có thể thấy người trẻ hạ miệng ly khi cụng ly với người lớn tuổi để tỏ ý kính trọng.
+   - Trong một buổi gặp trang trọng, có thể dùng hai tay khi trao hoặc nhận quà, danh thiếp. Khi nhận danh thiếp, hãy đọc tên và chức danh trước khi cất.
 
 ## 4. Thực hành chuyển giọng (Tự kiểm tra)
 

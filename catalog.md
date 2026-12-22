@@ -1,6 +1,35 @@
-# 276 bài theo chủ đề
+# Mục lục · 276 bài TOEIC, IELTS, HSK và 6 bài tiếng Việt
 
 [Trang đầu](README.md) · Tìm tên chủ đề tiếng Việt hoặc từ khóa bằng Ctrl+F.
+
+## Tiếng Việt
+
+- [V01 · Đọc đúng dấu, chào đúng vai](vietnamese/foundations/README.md) · bảng chữ cái, thanh điệu, xưng hô
+- [V02 · Ngữ pháp tiếng Việt](vietnamese/reference/grammar.md) · loại từ, thời gian, câu hỏi, phủ định, so sánh, từ nối
+- [V03 · Viết rõ người, rõ việc](vietnamese/reference/writing.md) · sửa câu, thuật lời, tin nhắn
+- [V04 · Văn hóa Việt Nam](vietnamese/culture.md) · mời cơm, Tết, Trung thu, Quan họ, gốm Chăm
+- [V05 · Lịch sử Việt Nam](vietnamese/history.md) · Đông Sơn, Óc Eo, Mỹ Sơn, Thăng Long, Hội An, Huế, Đổi mới
+- [V06 · Lịch sử chữ viết](vietnamese/reference/scripts.md) · chữ Hán, chữ Nôm, chữ Quốc ngữ, Truyện Kiều, từ Hán Việt
+- [Ôn tập tiếng Việt](vietnamese/review.md) · giới thiệu văn hóa Việt Nam
+
+### Chuyên đề V04 · Văn hóa và phong tục
+
+- [VH01 · Tây Bắc, Đông Bắc, trung du và đồng bằng Bắc Bộ](vietnamese/culture/north.md) · xòe, chợ phiên, Then, hội làng, rước nước
+- [VH02 · Bắc Trung Bộ, Nam Trung Bộ và Tây Nguyên](vietnamese/culture/central.md) · Ví Giặm, cầu ngư, bài chòi, Katê, bến nước, cồng chiêng
+- [VH03 · Đông Nam Bộ và Tây Nam Bộ](vietnamese/culture/south.md) · Nguyên tiêu, Nghinh Ông, chợ nổi, Oóc Om Bóc, đờn ca tài tử
+- [Tra cứu 54 dân tộc](vietnamese/culture/communities.md) · địa bàn, cưới hỏi, nghề thủ công, sinh hoạt, nghi lễ và nguồn từng mục
+
+### Chuyên đề V05 · Lịch sử Việt Nam
+
+- [LS01 · Dựng nước đến 938](vietnamese/history/01-origins.md) · Văn Lang, Âu Lạc, Bắc thuộc, Vạn Xuân, Sa Huỳnh, Chăm Pa, Phù Nam
+- [LS02 · 939–1858](vietnamese/history/02-dynasties.md) · Ngô, Đinh, Tiền Lê, Lý, Trần, Hồ, Lam Sơn, Lê sơ, Mạc, Trịnh – Nguyễn, Tây Sơn, triều Nguyễn
+- [LS03 · 1858–1975](vietnamese/history/03-independence.md) · thuộc địa, phong trào yêu nước, Cách mạng tháng Tám, Điện Biên Phủ, Genève, Paris, 30/4
+- [LS04 · Từ 1975 đến nay](vietnamese/history/04-contemporary.md) · thống nhất, biên giới, bao cấp, Đổi mới, ASEAN, WTO, COVID-19, địa giới và các mốc năm 2026
+
+## Đối chiếu với tiếng Việt
+
+- [Ngữ pháp Anh – Việt](english/reference/grammar.md#đối-chiếu-với-tiếng-việt) · [Giao tiếp và ngày lễ ở Anh, Mỹ và Việt Nam](english/practical/culture.md)
+- [Ngữ pháp Trung – Việt](chinese/reference/grammar.md#đối-chiếu-với-tiếng-việt) · [Giao tiếp và phong tục ở Trung Quốc và Việt Nam](chinese/practical/culture.md)
 
 ## TOEIC 225
 

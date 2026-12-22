@@ -4,6 +4,8 @@
 
 Trang này tập trung vào **tiếng Anh giao tiếp thực tế và môi trường làm việc quốc tế** — nơi sự tự nhiên, rõ ràng và đúng sắc thái quan trọng không kém ngữ pháp chuẩn.
 
+Học thêm [cách xưng hô, nhận lời mời và kể về ngày lễ ở Anh, Mỹ so với Việt Nam](culture.md).
+
 ## 1. Giao tiếp đời sống và du lịch
 
 ### A. Bắt chuyện tự nhiên (Small Talk) và duy trì hội thoại
@@ -77,7 +79,7 @@ Minh
 
 ## 3. Ngôn ngữ lịch sự và giảm sắc thái cứng (Politeness & Hedging)
 
-Người học Việt Nam hay vô tình nói quá gắt khi dịch trực tiếp từ tiếng Việt sang tiếng Anh (*You must…*, *I want…*, *This is wrong.*). So sánh cách chuyển đổi:
+Trong email nhờ đồng nghiệp giúp đỡ, câu mệnh lệnh có thể nghe gắt nếu hai bên chưa thân. Hãy thử các cách nói dưới đây. Khi cần truyền đạt yêu cầu bắt buộc, vẫn có thể dùng *must* để giữ đúng mức độ yêu cầu.
 
 | Quá thẳng (tránh trong công sở) | Tự nhiên & chuyên nghiệp hơn | Nguyên tắc đã áp dụng |
 |---|---|---|

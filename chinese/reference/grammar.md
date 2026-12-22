@@ -2,13 +2,15 @@
 
 [Kho kiến thức](README.md) · [Nhập môn](../foundations/README.md) · [Lượng từ](classifiers.md) · [Từ gần nghĩa & Thành ngữ](synonyms-and-idioms.md)
 
-Tài liệu gồm hai phần: **[Hệ thống ngữ pháp cốt lõi](#hệ-thống-ngữ-pháp-cốt-lõi)** (HSK 1–9) để tra cứu nguyên lý xuyên suốt, và **[Mẫu câu theo cấp HSK](#hsk)** liên kết trực tiếp tới từng nhóm bài luyện tập. Quy ước: `S` = chủ ngữ, `V` = động từ, `O` = tân ngữ, `C` = bổ ngữ, `Adj` = tính từ.
+**Chọn phần học** — [Hệ thống ngữ pháp cốt lõi](#hệ-thống-ngữ-pháp-cốt-lõi) · [Đối chiếu với tiếng Việt](#đối-chiếu-với-tiếng-việt) · [Mẫu câu theo cấp HSK](#hsk)
+
+Quy ước chung — `S` = chủ ngữ, `V` = động từ, `O` = tân ngữ, `C` = bổ ngữ, `Adj` = tính từ.
 
 ## Hệ thống ngữ pháp cốt lõi
 
 ### 1. Trật tự câu chuẩn tiếng Trung
 
-Khác với tiếng Việt (nơi chốn và thời gian hay đặt cuối câu), tiếng Trung đặt **thời gian, địa điểm, cách thức trước động từ**:
+Trong câu kể hoạt động, tiếng Trung thường đặt **thời gian, nơi diễn ra hành động và cách thức trước động từ**. Tiếng Việt có thể đưa thời gian lên đầu câu và thường để nơi diễn ra hành động ở cuối câu.
 
 > **`S + Thời gian + Địa điểm (在…) + Trạng ngữ/Cách thức + V + (Bổ ngữ) + O`**  
 > *我昨天晚上八点在图书馆跟同学认真地复习了两个小时。*  
@@ -17,7 +19,7 @@ Khác với tiếng Việt (nơi chốn và thời gian hay đặt cuối câu),
 - Thời gian có thể đưa lên đầu câu trước `S` để nhấn mạnh bối cảnh (*明天上午八点，我们在会议室开会。*).
 - **Vị trí của `在 + địa điểm`**:
   - Đặt **trước V** khi chỉ nơi diễn ra hành động (*我在家工作* — Tôi làm việc ở nhà).
-  - Đặt **sau V** khi chỉ vị trí kết quả sau hành động (*书放在桌子上* — Quyển sách đặt trên bàn; *我住在河内* — Tôi sống ở Hà Nội).
+  - Đặt **sau V** khi chỉ vị trí kết quả (*书放在桌子上* — Quyển sách đặt trên bàn) hoặc bổ sung nơi cư trú cho *住* (*我住在河内* — Tôi sống ở Hà Nội).
 
 ### 2. Phân biệt trợ từ kết cấu `的 / 地 / 得`
 
@@ -98,6 +100,75 @@ Cả ba đều đọc thanh nhẹ *de*, nhưng khác hẳn chức năng:
 | **Lựa chọn** | 或者…或者… *(trần thuật)* · 还是 *(câu hỏi)* · 不是…就是… · 与其…不如… · 宁可…也不… | HSK 2–7 |
 
 ---
+
+## Đối chiếu với tiếng Việt
+
+Thử dịch từng câu trước khi nhìn Pinyin. Đối chiếu lại với [cấu trúc câu tiếng Việt](../../vietnamese/reference/grammar.md) nếu bản dịch đổi người, đổi thời điểm hoặc đổi số lượng.
+
+### Nhìn từ trung tâm của cụm danh từ
+
+| Tiếng Việt | Tiếng Trung | Pinyin |
+|---|---|---|
+| hai cuốn sách này | 这两本书 | zhè liǎng běn shū |
+| sách của cô giáo | 老师的书 | lǎoshī de shū |
+| cuốn sách tôi mua hôm qua | 我昨天买的那本书 | wǒ zuótiān mǎi de nà běn shū |
+| Tôi đọc sách ở nhà vào buổi tối. | 我晚上在家看书。 | Wǒ wǎnshang zài jiā kàn shū. |
+
+Trong ba cụm đầu, hãy khoanh *书*. Phần cho biết sách của ai hay ai mua đứng trước danh từ, nối bằng *的*. Với *这两本书*, đã có từ chỉ định, số và lượng từ, không cần thêm *的*. Xem thêm [cách chọn lượng từ](classifiers.md).
+
+### Cùng một cuộc hẹn, bốn kiểu hỏi
+
+| Muốn biết | Mẫu câu và Pinyin | Một câu trả lời |
+|---|---|---|
+| Bạn có đi không? | 你去吗？ *Nǐ qù ma?* | 去。 *Qù.* — Có đi. |
+| Bạn đi hay không đi? | 你去不去？ *Nǐ qù bu qù?* | 不去。 *Bú qù.* — Không đi. |
+| Bạn đi đâu? | 你去哪儿？ *Nǐ qù nǎr?* | 去书店。 *Qù shūdiàn.* — Đi hiệu sách. |
+| Bạn đi hôm nay hay ngày mai? | 你今天去还是明天去？ *Nǐ jīntiān qù háishi míngtiān qù?* | 明天去。 *Míngtiān qù.* — Mai đi. |
+
+Trong các câu hỏi thông thường này, chọn một cách hỏi. Tránh ghép *去不去* với *吗*. Từ hỏi đứng đúng vị trí của thông tin cần tìm, như *谁请你？* (*Shéi qǐng nǐ?* — Ai mời bạn?) và *你请谁？* (*Nǐ qǐng shéi?* — Bạn mời ai?).
+
+### Khi tiếng Việt dùng “là”, “rất”, “đã” hoặc “chưa”
+
+- **Nghề nghiệp** — 她是老师。 *Tā shì lǎoshī.* — Cô ấy là giáo viên. Phủ định bằng *不是*.
+- **Tính chất** — 她很忙。 *Tā hěn máng.* — Cô ấy bận. Trong câu miêu tả trung tính, *很* có thể đọc nhẹ. Muốn nói “không bận”, dùng *她不忙* (*Tā bù máng*).
+- **Đã từng làm** — 我去过北京。 *Wǒ qùguo Běijīng.* — Tôi từng đến Bắc Kinh. Chưa từng đến là *我没去过北京* (*Wǒ méi qùguo Běijīng*).
+- **Kết quả cụ thể** — 我看完了。 *Wǒ kànwán le.* — Tôi đọc xong rồi. *我还没看完* (*Wǒ hái méi kànwán*) là “Tôi vẫn chưa đọc xong”. *完* cho biết đã đến cuối.
+- **Thay đổi dự định** — 我不去了。 *Wǒ bú qù le.* — Tôi không đi nữa. *了* ở cuối thông báo quyết định mới. So với *我没去* (*Wǒ méi qù* — Tôi đã không đi).
+
+### Phạm vi phủ định với 都
+
+Giả sử nhóm có ba người. Đặt *不* ở hai vị trí rồi đếm xem có thể có bao nhiêu người đi.
+
+| Câu | Nghĩa | Số người đi |
+|---|---|---|
+| 他们都去。 *Tāmen dōu qù.* | Họ đều đi. | 3 |
+| 他们都不去。 *Tāmen dōu bú qù.* | Họ đều không đi. | 0 |
+| 他们不都去。 *Tāmen bù dōu qù.* | Không phải tất cả họ đều đi. | Ít hơn 3, thường ngụ ý có người đi. |
+
+Khi đã biết hai người đi, nói thẳng *他们三个人中有两个人去* (*Tāmen sān ge rén zhōng yǒu liǎng ge rén qù*) để giữ con số.
+
+### Tự dịch và sửa lỗi
+
+1. Xếp *书 / 两 / 这 / 本* thành “hai cuốn sách này”.
+2. Đổi *你明天去不去吗？* thành hai câu hỏi tự nhiên cùng nghĩa.
+3. Hỏi khách muốn uống trà hay cà phê.
+4. Dịch “Hôm qua tôi không đi” và “Tôi không đi nữa”. Vì sao chỉ câu sau cần *了* trong hai đáp án mẫu?
+5. Ba người đều ở nhà, không ai đi. Chọn *他们都不去* hay *他们不都去* để báo chính xác.
+6. Sửa *她是很忙* thành câu miêu tả trung tính và hỏi xem cô ấy đã đọc xong chưa.
+
+<details>
+<summary>Đáp án kèm Pinyin</summary>
+
+1. 这两本书。 *Zhè liǎng běn shū.* Từ chỉ định đứng đầu, lượng từ đứng trước danh từ.
+2. 你明天去不去？ *Nǐ míngtiān qù bu qù?* Hoặc 你明天去吗？ *Nǐ míngtiān qù ma?*
+3. 您喝茶还是喝咖啡？ *Nín hē chá háishi hē kāfēi?* Dùng *还是* để người nghe chọn.
+4. 昨天我没去。 *Zuótiān wǒ méi qù.* / 我不去了。 *Wǒ bú qù le.* Câu đầu phủ định một việc đã định vị trong quá khứ. Câu sau báo thay đổi ý định.
+5. 他们都不去。 *Tāmen dōu bú qù.* Phủ định việc đi của từng người trong cả nhóm.
+6. 她很忙。 *Tā hěn máng.* / 她看完了吗？ *Tā kànwán le ma?* Dùng *完* để hỏi về kết quả.
+
+</details>
+
+Áp dụng khi [mời trà và hỏi thăm ngày Tết](../practical/culture.md).
 
 ## HSK
 

@@ -2,7 +2,9 @@
 
 [Kho kiến thức](README.md) · [Nhập môn](../foundations/README.md) · [Họ từ](word-formation.md) · [Collocations & Từ dễ nhầm](collocations-and-confusables.md)
 
-Tài liệu gồm ba phần: **[Hệ thống ngữ pháp cốt lõi](#hệ-thống-ngữ-pháp-cốt-lõi)** (10 chuyên đề nền tảng đến học thuật), **[Mẫu câu theo cấp TOEIC](#toeic)** và **[Mẫu câu theo cấp IELTS](#ielts)**. Quy ước: `S` = chủ ngữ, `V` = động từ nguyên mẫu, `V2` = quá khứ đơn, `V3` = quá khứ phân từ, `O` = tân ngữ.
+**Chọn phần học** — [10 chuyên đề cốt lõi](#hệ-thống-ngữ-pháp-cốt-lõi) · [Đối chiếu với tiếng Việt](#đối-chiếu-với-tiếng-việt) · [Mẫu câu TOEIC](#toeic) · [Mẫu câu IELTS](#ielts)
+
+Quy ước chung — `S` = chủ ngữ, `V` = động từ nguyên mẫu, `V2` = quá khứ đơn, `V3` = quá khứ phân từ, `O` = tân ngữ.
 
 ## Hệ thống ngữ pháp cốt lõi
 
@@ -135,6 +137,78 @@ Khi động từ tường thuật ở quá khứ (*said, noted, warned, explaine
 | **Tổng kết** | *Overall, In summary, On balance, Ultimately* | — |
 
 ---
+
+## Đối chiếu với tiếng Việt
+
+Đọc cột tiếng Việt trước rồi tự viết câu tiếng Anh. Dùng [bài ngữ pháp tiếng Việt](../../vietnamese/reference/grammar.md) để kiểm tra ý định ban đầu.
+
+### Từ câu ngắn đến câu hỏi
+
+| Tiếng Việt | Tiếng Anh | Điểm cần kiểm tra |
+|---|---|---|
+| Lạnh quá! | *It’s so cold!* | Câu đầy đủ nói về thời tiết dùng chủ ngữ *it* và động từ *be*. |
+| Phòng này yên tĩnh. | *This room is quiet.* | Cần *is* trước tính từ làm vị ngữ. |
+| Có hai chiếc ghế trong phòng. | *There are two chairs in the room.* | Dùng *there are* để giới thiệu những vật hiện diện. |
+| Phòng này có hai cửa sổ. | *This room has two windows.* | Chủ ngữ là vật có đặc điểm được nói đến. |
+| Phòng này có yên tĩnh không? | *Is this room quiet?* | Đưa *is* ra trước chủ ngữ. |
+| Phòng này có nhìn ra sông không? | *Does this room overlook the river?* | Thêm *does*, giữ *overlook* ở dạng nguyên mẫu. |
+
+Thử lấy *Mai invited Tom* làm câu gốc. Thay tên cần hỏi bằng *who*.
+
+- **Ai mời Tom?** — *Who invited Tom?* Từ hỏi đã là chủ ngữ. Trong câu hỏi trung tính này, không thêm *did*.
+- **Mai mời ai?** — *Who did Mai invite?* Từ hỏi thay tân ngữ, *did* mang dấu hiệu quá khứ.
+- **Bạn có biết Mai đã mời ai không?** — *Do you know who Mai invited?* Chỉ câu hỏi bên ngoài cần *do*. Mệnh đề bên trong giữ trật tự *Mai invited*.
+
+### Đếm, xác định và giới hạn số lượng
+
+| Muốn nói | Cách viết | Giải thích |
+|---|---|---|
+| hai bức ảnh cũ này | *these two old photos* | *These* đứng đầu, *old* đứng trước *photos*. |
+| hai lời khuyên | *two pieces of advice* | *Advice* không đếm trực tiếp. Đánh dấu số nhiều ở *pieces*. |
+| một chiếc ghế còn trống → chiếc ghế vừa nói | *I saw a free seat. The seat was near the door.* | Lần sau, người đọc xác định được chiếc ghế nào. |
+| vẫn có vài ghế | *There are a few seats left.* | *A few* nhấn vào số ghế còn có thể dùng. |
+| còn rất ít ghế | *There are few seats left.* | *Few* nhấn vào sự ít ỏi. Với *time* chỉ thời gian, dùng *a little / little*. |
+
+**Cẩn thận khi báo số liệu** — *Not all visitors booked in advance* nghĩa là có khách chưa đặt trước. *No visitors booked in advance* khẳng định số khách đặt trước bằng 0. Nếu biết 8 trong 10 người đã đặt, hãy viết *Eight of the ten visitors booked in advance*.
+
+### Chọn thì theo tình huống
+
+1. **Từng đến, không nêu lần cụ thể** — *I’ve been to Huế twice.* Hai lần tính đến hiện tại.
+2. **Kể một chuyến đã kết thúc** — *I went to Huế last May.* Mốc *last May* đặt chuyến đi trong quá khứ đã khép lại.
+3. **Bắt đầu trước đây và còn tiếp diễn** — *I’ve lived here for two years.* Tôi sống ở đây được hai năm rồi và hiện vẫn ở đây. *I lived there for two years* kể về một giai đoạn đã qua.
+4. **Hẹn việc sẽ làm khi đến nơi** — *I’ll call you when I arrive.* Mệnh đề thời gian dùng hiện tại đơn. So với *I don’t know when I’ll arrive* — ở đây *when* dẫn câu hỏi gián tiếp về giờ đến.
+
+### Ghép câu và giữ nguyên ý
+
+Tiếng Việt hay dùng cặp *vì… nên…*, *tuy… nhưng…*. Trong các câu sau, chọn một từ nối tiếng Anh rồi sắp xếp hai vế theo từ đã chọn.
+
+| Quan hệ | Cách 1 | Cách 2 |
+|---|---|---|
+| Vì mưa nên chúng tôi ở nhà. | *Because it rained, we stayed home.* | *It rained, so we stayed home.* |
+| Tuy mưa nhưng chúng tôi vẫn đi. | *Although it rained, we still went.* | *It rained, but we still went.* |
+
+### Tự sửa câu
+
+1. Sửa *Who did send the invitation?* thành câu hỏi trung tính về người gửi. Sau đó hỏi người nhận trong câu *Lan invited Minh*.
+2. Sửa *Could you tell me where is the entrance?*
+3. Sửa *She gave me two useful advices.*
+4. Dịch “Năm ngoái mình đến Huế. Mình sẽ gửi ảnh khi về đến nhà.”
+5. Có 18 trong 20 người đến đúng giờ. Sửa *Nobody arrived on time* theo hai cách, một cách dùng số và một cách dùng *not all*.
+6. Viết lại *Although the tickets were expensive, but we bought two* theo hai cách.
+
+<details>
+<summary>Đáp án và lý do</summary>
+
+1. *Who sent the invitation?* và *Who did Lan invite?* Trong câu đầu, *did send* có thể dùng để nhấn mạnh khi tranh luận, còn câu hỏi thông thường chỉ cần *sent*.
+2. *Could you tell me where the entrance is?* Phần sau *where* là câu hỏi gián tiếp.
+3. *She gave me two useful pieces of advice.* Đếm bằng *pieces*.
+4. *I went to Huế last year. I’ll send you the photos when I get home.* Chuyến đi có mốc quá khứ. *When I get home* chỉ thời điểm sẽ gửi.
+5. *Eighteen of the twenty people arrived on time.* Hoặc *Not everyone arrived on time.* Cách thứ hai bỏ mất số cụ thể.
+6. *Although the tickets were expensive, we bought two.* Hoặc *The tickets were expensive, but we bought two.*
+
+</details>
+
+Áp dụng khi [nhận lời mời và hỏi chủ nhà](../practical/culture.md). Tra thêm cách hỏi với [who trong Cambridge Grammar](https://dictionary.cambridge.org/grammar/british-grammar/who).
 
 ## TOEIC
 
